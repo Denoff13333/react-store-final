@@ -1,0 +1,229 @@
+[
+  {
+    "id": "1",
+    "title": "Беспроводные наушники",
+    "price": 11990,
+    "oldPrice": 14490,
+    "badge": "SALE",
+    "image": "https://ir.ozone.ru/s3/multimedia-x/c1000/6017481309.jpg",
+    "category": "Электроника",
+    "stock": 12,
+    "description": "Лёгкие и удобные, до 20 часов работы."
+  },
+  {
+    "id": "2",
+    "title": "Спортивная бутылка",
+    "price": 845,
+    "badge": "NEW",
+    "image": "https://avatars.mds.yandex.net/get-mpic/16466562/2a000001981bbd9bf6707ed7835d9b64c5f4/orig",
+    "category": "Спорт",
+    "stock": 34,
+    "description": "Пищевой пластик, 700 мл."
+  },
+  {
+    "id": "3",
+    "title": "Футболка унисекс",
+    "price": 999,
+    "image": "https://avatars.mds.yandex.net/get-mpic/5220932/2a00000197d508ae8a7c47955a6bc891c668/orig",
+    "category": "Одежда",
+    "stock": 22,
+    "description": "100% хлопок, плотность 180 г/м²."
+  },
+  {
+    "id": "4",
+    "title": "Рюкзак городской",
+    "price": 2600,
+    "image": "https://avatars.mds.yandex.net/get-mpic/7547708/img_id1149586551880401691.jpeg/orig",
+    "category": "Аксессуары",
+    "stock": 8,
+    "description": "Объём 22 л, отделение для ноутбука."
+  },
+  {
+    "id": "5",
+    "title": "Кружка керамическая",
+    "price": 399,
+    "image": "https://main-cdn.sbermegamarket.ru/big2/hlr-system/-13/025/453/912/516/7/100065311411b4.webp",
+    "category": "Дом",
+    "stock": 50,
+    "description": "Объём 350 мл, можно мыть в ПММ."
+  },
+  {
+    "id": "6",
+    "title": "Мышь Bluetooth",
+    "price": 1300,
+    "oldPrice": 1600,
+    "badge": "SALE",
+    "image": "https://avatars.mds.yandex.net/i?id=e08aba63c6258f1385641628b1de222a_l-4825925-images-thumbs&n=13",
+    "category": "Электроника",
+    "stock": 15,
+    "description": "Тихие клики, DPI 800–1600."
+  },
+  {
+    "id": "7",
+    "title": "Кроссовки беговые",
+    "price": 8199,
+    "image": "https://avatars.mds.yandex.net/i?id=fe05f5c3c486b4a40d626a1017856c3f_l-5710342-images-thumbs&n=13",
+    "category": "Спорт",
+    "stock": 6,
+    "description": "Амортизация, сетчатый верх."
+  },
+  {
+    "id": "8",
+    "title": "Скетчбук A5",
+    "price": 188,
+    "image": "https://www.etudesite.ru/upload/resize_cache/uf/a12/550_413_140cd750bba9870f18aada2478b24840a/998f20f5d9ec04d761e25ba6cc8abf78.jpg",
+    "category": "Творчество",
+    "stock": 40,
+    "description": "160 страниц, бумага 100 г/м²."
+  },
+  {
+    "id": "9",
+    "title": "Пауэрбанк 20000 мА·ч",
+    "price": 2699,
+    "badge": "NEW",
+    "image": "https://avatars.mds.yandex.net/get-mpic/7543961/img_id904307758277947798.jpeg/orig",
+    "category": "Электроника",
+    "stock": 18,
+    "description": "Быстрая зарядка PD 22.5W."
+  },
+  {
+    "id": "10",
+    "title": "Фитнес-резинки (набор)",
+    "price": 1379,
+    "image": "https://cdn1.ozone.ru/s3/multimedia-1/6022008637.jpg",
+    "category": "Спорт",
+    "stock": 28,
+    "description": "5 уровней нагрузки, компактный чехол."
+  },
+  {
+    "id": "11",
+    "title": "Толстовка худи",
+    "price": 2735,
+    "oldPrice": 3100,
+    "badge": "SALE",
+    "image": "https://cdn1.ozone.ru/s3/multimedia-7/6855896347.jpg",
+    "category": "Одежда",
+    "stock": 14,
+    "description": "Флис, капюшон, карман-кенгуру."
+  },
+  {
+    "id": "12",
+    "title": "Ремень кожаный",
+    "price": 1154,
+    "image": "https://static.tildacdn.com/tild6630-3731-4337-b763-383231333631/4ac04c5b81d2d8a61bd8.jpg",
+    "category": "Аксессуары",
+    "stock": 11,
+    "description": "Натуральная кожа, классическая пряжка."
+  },
+  {
+    "id": "13",
+    "title": "Термокружка 500 мл",
+    "price": 1199,
+    "image": "https://avatars.mds.yandex.net/get-mpic/12511153/2a0000018f4b1032d988d8268be618bc67f4/orig",
+    "category": "Дом",
+    "stock": 33,
+    "description": "Держит тепло до 6 часов."
+  },
+  {
+    "id": "14",
+    "title": "Клавиатура компактная",
+    "price": 3688,
+    "image": "https://avatars.mds.yandex.net/get-mpic/1750207/img_id3412241948334890957.jpeg/orig",
+    "category": "Электроника",
+    "stock": 17,
+    "description": "87 клавиш, низкий профиль."
+  },
+  {
+    "id": "15",
+    "title": "Гантели 2×5 кг",
+    "price": 2104,
+    "image": "https://avatars.mds.yandex.net/get-mpic/5236584/img_id1541020875031845848.jpeg/9hq",
+    "category": "Спорт",
+    "stock": 9,
+    "description": "Гексагональные, не катятся."
+  },
+  {
+    "id": "16",
+    "title": "Носки спортивные 3 пары",
+    "price": 990,
+    "image": "https://m.media-amazon.com/images/I/715bA-Rv4rL.jpg",
+    "category": "Одежда",
+    "stock": 60,
+    "description": "Дышащие, без швов."
+  },
+  {
+    "id": "17",
+    "title": "Сумка-тоут",
+    "price": 2650,
+    "badge": "NEW",
+    "image": "https://i.pinimg.com/736x/26/27/da/2627dabeff51c83f3579472cfe431be7.jpg",
+    "category": "Аксессуары",
+    "stock": 20,
+    "description": "Плотная ткань, внутренний карман."
+  },
+  {
+    "id": "18",
+    "title": "Плед флисовый",
+    "price": 890,
+    "image": "https://www.auchan.ru/f/c/insecure/w:620/plain/https://www.auchan.ru/files/original/19453134/",
+    "category": "Дом",
+    "stock": 25,
+    "description": "Размер 150×200 см, мягкий материал."
+  },
+  {
+    "id": "19",
+    "title": "Колонка портативная",
+    "price": 3999,
+    "image": "https://cdn1.ozone.ru/s3/multimedia-1-l/c600/7663015461.jpg",
+    "category": "Электроника",
+    "stock": 13,
+    "description": "IPX6, до 12 часов музыки."
+  },
+  {
+    "id": "20",
+    "title": "Эспандер кистевой",
+    "price": 329,
+    "image": "https://cdn1.ozone.ru/s3/multimedia-6/c600/6642596058.jpg",
+    "category": "Спорт",
+    "stock": 44,
+    "description": "Регулируемое сопротивление."
+  },
+  {
+    "id": "21",
+    "title": "Рубашка классическая",
+    "price": 6990,
+    "image": "https://avatars.mds.yandex.net/i?id=15c16818f060d8c9a655eff76b531a09_l-5288220-images-thumbs&n=13",
+    "category": "Одежда",
+    "stock": 7,
+    "description": "Приталенный крой, лёгкая ткань."
+  },
+  {
+    "id": "22",
+    "title": "Очки солнцезащитные",
+    "price": 5931,
+    "image": "https://avatars.mds.yandex.net/i?id=bccfabf8353faecda8a719819b792009_l-4255692-images-thumbs&n=13",
+    "category": "Аксессуары",
+    "stock": 19,
+    "description": "UV400, поляризация."
+  },
+  {
+    "id": "23",
+    "title": "Свечи ароматические (набор)",
+    "price": 961,
+    "image": "https://cdn1.ozone.ru/s3/multimedia-b/6855765131.jpg",
+    "category": "Дом",
+    "stock": 36,
+    "description": "Ваниль, цитрус, лаванда."
+  },
+  {
+    "id": "24",
+    "title": "Лампа настольная",
+    "price": 2300,
+    "oldPrice": 2880,
+    "badge": "SALE",
+    "image": "https://avatars.mds.yandex.net/get-mpic/5253116/2a00000195f42b28b687c4b3a3ae5413418d/orig",
+    "category": "Дом",
+    "stock": 16,
+    "description": "Тёплый свет, питание от USB-C."
+  }
+]
